@@ -1,0 +1,16 @@
+{
+ "v": 1,
+ "kit": "1.3.0",
+ "site": "newport-tower-3d",
+ "build": "96804119312b39e8",
+ "created": "2026-12-23T22:26:32.487Z",
+ "partners": {
+  "15c07b1f5345d2d1f82184e8fe07f2276b32947967e039afa121bba9909b65c4": {
+   "salt": "xZ8jBk5RUGLSMFr3lN/owQ==",
+   "iter": 600000,
+   "epk": "EYgHvtOHOOkDdYm6I8Evq9i2BEj4WeRDOT7rs82te0M=",
+   "iv": "HJ8o8r8TDr288tpm",
+   "ct": "eAYZdG+yo7jMg7E74vhYMt5Mi94sOJaHFAz8f53BuV04OWT0zmtnfNuYpgc6O/WUBpLIfOEeYMIoWHcJVz5ja+Dj9qp3uTotZKhr3MOszQI5h2h5r5F1CfzV0i7qdayBzTyAhr2XutBitfNdOhjunM0="
+  }
+ }
+}
